@@ -50,3 +50,11 @@
 #     Можно на аттракцион: False
 
 # Решение
+
+height = int(input())
+age = int(input())
+adult = input()
+
+can_go = height >= 120 and (age >= 10 or adult == "да")
+
+print("Можно на аттракцион:", can_go)

@@ -39,3 +39,12 @@
 #     False
 
 # Решение
+
+remainder = int(input("остаток товара на складе:"))
+price = int(input("цена:"))
+money = int(input("денег у покупателя:"))
+
+if remainder >= 1 and price < money:
+    print("true")
+else:
+    print("false")

@@ -49,3 +49,27 @@
 #     Допущен: False
 
 # Решение
+
+attendance = int(input("Посещаемость: "))
+labs = int(input("Сдано лабораторных: "))
+debt = int(input("Долг по оплате: "))
+
+if attendance >= 75:
+    print("Посещаемость: True")
+else:
+    print("Посещаемость: False")
+
+if labs >= 8:
+    print("Лабораторные: True")
+else:
+    print("Лабораторные: False")
+
+if debt == 0:
+    print("Оплата: True")
+else:
+    print("Оплата: False")
+
+if attendance >= 75 and labs >= 8 and debt == 0:
+    print("Допущен к экзамену")
+else:
+    print("Не допущен к экзамену")

@@ -40,7 +40,11 @@
 #     True
 
 # Решение: исправьте программу ниже
-a = int(input("Остаток на счёте 1: "))
-b = int(input("Остаток на счёте 2: "))
-c = int(input("Остаток на счёте 3: "))
-print(a or b or c < 0)
+account1 = int(input("Первый счёт: "))
+account2 = int(input("Второй счёт: "))
+account3 = int(input("Третий счёт: "))
+
+if account1 < 0 or account2 < 0 or account3 < 0:
+    print("True")
+else:
+    print("False")

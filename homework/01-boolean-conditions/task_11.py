@@ -49,3 +49,23 @@
 #     False
 
 # Решение
+
+count = 0
+
+cash1 = input("Первая касса: ")
+cash2 = input("Вторая касса: ")
+cash3 = input("Третья касса: ")
+
+if cash1 == "да":
+    count += 1
+
+if cash2 == "да":
+    count += 1
+
+if cash3 == "да":
+    count += 1
+
+if count == 1:
+    print("True")
+else:
+    print("False")
